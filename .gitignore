@@ -1,0 +1,16 @@
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+.env
+dist/
+*.egg-info/
+.DS_Store
+.vite/
+server_out.txt
+server_err.txt
+vite_out.txt
+vite_err.txt
+package-lock.json
